@@ -34,11 +34,26 @@ public class ContohString {
                 append(3.0).append(" 27 itu adalah ").append(false).append(" huehahahah").append(" Sama Yaa").
                 append(3.0).append(" 27 itu adalah ").append(false).append(" huehahahah").toString();
         System.out.println("Nilai StrTampung Adalah "+strTampung);
+        int intTampung = strTampung.length();
+        System.out.println("Panjang karakter strTampung : "+intTampung);
 
         sBuild.setLength(0);
         strTampung = sBuild.toString();
         sBuild.setLength(0);
         System.out.println(sBuild.append("Nilai StrTampung Adalah ").append(strTampung).toString());
-//        int intX = 12;
+
+//        for (int i = 0; i < intTampung; i++) {
+//            System.out.print("-");
+//        }
+        String strCoba  = "Paul Juara Coding";
+        char [] chArr = strCoba.toCharArray();
+        int intCoba = strCoba.length();
+        System.out.println("Chart ke 3 : "+(strCoba.charAt(5)));
+        for (int i = 0; i < intCoba; i++) {
+            System.out.println(chArr[i]);
+        }
+        for (int i = 0; i < intCoba; i++) {
+            System.out.println(strCoba.charAt(i));
+        }
     }
 }
